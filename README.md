@@ -10,6 +10,14 @@ Je pars de la décision à prendre, pas de la technologie.
 
 ## Projets à découvrir
 
+### ❄️ Pointe d'hiver
+
+**Fera-t-il assez froid pour faire grimper la demande d'électricité au Québec ?** Le site donne une prévision pour demain et après-demain. Chaque prévision est écrite dans un journal public avant la journée, puis comparée à la réalité, erreurs comprises.
+
+**[Voir le site](https://pointe-hiver-a11dbf5c676f.herokuapp.com/)** · [Documentation](https://pointe-hiver-a11dbf5c676f.herokuapp.com/guide/) · [Voir le code](https://github.com/youssoupha-marega/pointe-hiver)
+
+[![Page d'accueil de Pointe d'hiver](https://raw.githubusercontent.com/youssoupha-marega/pointe-hiver/main/docs/images/accueil.png)](https://pointe-hiver-a11dbf5c676f.herokuapp.com/)
+
 ### ⚡ EnergyStock AI
 
 **Peut-on prévoir l'action NextEra Energy sur cinq jours ?** Non, pas de façon fiable. J'ai testé des modèles sur 5 485 jours de bourse : aucun ne fait clairement mieux que « le cours ne bouge pas ». La démo montre comment vérifier une idée avant d'y croire.
