@@ -34,6 +34,14 @@ Je pars de la décision à prendre, pas de la technologie.
 
 [![100 points, un par demande semblable au 311](https://raw.githubusercontent.com/youssoupha-marega/delais-311/main/docs/images/delais.png)](https://delais-311-8f193274fb7d.herokuapp.com/)
 
+### 💬 Brand Pulse
+
+**1 228 messages sont arrivés, vous avez le temps d'en lire 123 : lesquels ouvrir en premier ?** L'outil place les plus mécontents en haut et surligne les mots qui comptent. En lisant 10 % des messages, on trouve 46 % des mécontents, contre 25 % avec ma version de 2023. Une alerte, testée en local, prévient quand les messages ne ressemblent plus à ceux que le modèle connaît.
+
+**[Voir le site](https://brand-pulse-ai-3e53353602cd.herokuapp.com/)** · [Documentation](https://brand-pulse-ai-3e53353602cd.herokuapp.com/guide/) · [Voir le code](https://github.com/youssoupha-marega/brand-pulse-ai)
+
+[![La pile de messages triée par Brand Pulse](https://raw.githubusercontent.com/youssoupha-marega/brand-pulse-ai/main/docs/images/pile.png)](https://brand-pulse-ai-3e53353602cd.herokuapp.com/)
+
 ### ⚡ EnergyStock AI
 
 **Peut-on prévoir l'action NextEra Energy sur cinq jours ?** Non, pas de façon fiable. J'ai testé des modèles sur 5 485 jours de bourse : aucun ne fait clairement mieux que « le cours ne bouge pas ». La démo montre comment vérifier une idée avant d'y croire.
