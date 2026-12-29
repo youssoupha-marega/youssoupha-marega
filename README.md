@@ -18,6 +18,14 @@ Je pars de la décision à prendre, pas de la technologie.
 
 [![Page d'accueil de Pointe d'hiver](https://raw.githubusercontent.com/youssoupha-marega/pointe-hiver/main/docs/images/accueil.png)](https://pointe-hiver-a11dbf5c676f.herokuapp.com/)
 
+### 🚲 Battez l'algorithme
+
+**Avant 6 h, où envoyer un camion pour que les gens trouvent un vélo le matin ?** On trace sa tournée sur la carte de Montréal, puis on rejoue les trajets d'un vrai matin contre un algorithme. C'est une simulation, et ses limites sont écrites.
+
+**[Jouer](https://battez-l-algorithme-8effd31bd166.herokuapp.com/)** · [Documentation](https://battez-l-algorithme-8effd31bd166.herokuapp.com/guide/) · [Voir le code](https://github.com/youssoupha-marega/battez-l-algorithme)
+
+[![Carte du jeu Battez l'algorithme](https://raw.githubusercontent.com/youssoupha-marega/battez-l-algorithme/main/docs/images/jeu.png)](https://battez-l-algorithme-8effd31bd166.herokuapp.com/)
+
 ### ⚡ EnergyStock AI
 
 **Peut-on prévoir l'action NextEra Energy sur cinq jours ?** Non, pas de façon fiable. J'ai testé des modèles sur 5 485 jours de bourse : aucun ne fait clairement mieux que « le cours ne bouge pas ». La démo montre comment vérifier une idée avant d'y croire.
