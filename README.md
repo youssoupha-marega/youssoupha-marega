@@ -10,7 +10,7 @@ Je pars de la décision à prendre, pas de la technologie.
 
 ## Sur ma table de travail
 
-- **EnergyStock AI :** les cours de 18 entreprises d'énergie aident-ils à prévoir l'action de l'une d'elles ? Je remets ce prototype en état pour le vérifier et publier le résultat, bon ou mauvais.
+- **EnergyStock AI :** les cours de 17 entreprises d'énergie aident-ils à prévoir l'action de l'une d'elles ? Je remets ce prototype en état pour le vérifier et publier le résultat, bon ou mauvais.
 - **Assistant de recherche :** retrouver une réponse dans un long document technique en posant une question en langage courant. Je le teste sur mon rapport de maîtrise en statistique.
 
 ## Mes outils
