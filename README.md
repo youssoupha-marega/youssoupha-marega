@@ -8,9 +8,18 @@ Je pars de la décision à prendre, pas de la technologie.
 
 [LinkedIn](https://linkedin.com/in/youssoupha-marega)
 
+## Projet à découvrir
+
+### ⚡ EnergyStock AI
+
+**Peut-on prévoir l'action NextEra Energy sur cinq jours ?** Non, pas de façon fiable. J'ai testé des modèles sur 5 485 jours de bourse : aucun ne fait clairement mieux que « le cours ne bouge pas ». La démo montre comment vérifier une idée avant d'y croire.
+
+**[Voir la démo](https://energystock-ai-336f6ab6fc72.herokuapp.com/)** · [Voir le code](https://github.com/youssoupha-marega/energy-stock-ai)
+
+[![Page de la démo EnergyStock AI](https://raw.githubusercontent.com/youssoupha-marega/energy-stock-ai/main/docs/images/demo.png)](https://energystock-ai-336f6ab6fc72.herokuapp.com/)
+
 ## Sur ma table de travail
 
-- **EnergyStock AI :** les cours de 17 entreprises d'énergie aident-ils à prévoir l'action de l'une d'elles ? Je remets ce prototype en état pour le vérifier et publier le résultat, bon ou mauvais.
 - **Assistant de recherche :** retrouver une réponse dans un long document technique en posant une question en langage courant. Je le teste sur mon rapport de maîtrise en statistique.
 
 ## Mes outils
