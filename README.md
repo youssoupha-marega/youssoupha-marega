@@ -6,9 +6,9 @@ Chez Nordikeau, je développe des solutions de données et d'IA de bout en bout 
 
 Je pars de la décision à prendre, pas de la technologie.
 
-[LinkedIn](https://linkedin.com/in/youssoupha-marega)
+[Mon site](https://www.youssouphamarega.com) · [LinkedIn](https://linkedin.com/in/youssoupha-marega)
 
-## Projet à découvrir
+## Projets à découvrir
 
 ### ⚡ EnergyStock AI
 
@@ -18,9 +18,13 @@ Je pars de la décision à prendre, pas de la technologie.
 
 [![Page de la démo EnergyStock AI](https://raw.githubusercontent.com/youssoupha-marega/energy-stock-ai/main/docs/images/demo.png)](https://energystock-ai-336f6ab6fc72.herokuapp.com/)
 
-## Sur ma table de travail
+### 📖 Copilote de recherche
 
-- **Assistant de recherche :** retrouver une réponse dans un long document technique en posant une question en langage courant. Je le teste sur mon rapport de maîtrise en statistique.
+**Comment retrouver une réponse dans un rapport de 60 pages ?** On pose une question en langage courant. Le copilote montre les passages les plus proches, ouvre la vraie page et prévient quand il n'est pas sûr. Je l'ai comparé à une recherche par mots classique : aucun gain démontré sur le test, et je le dis.
+
+**[Voir la démo](https://ymarega-copilot-54d75654c763.herokuapp.com/)** · [Voir le code](https://github.com/youssoupha-marega/ymarega-copilot)
+
+[![Page du copilote de recherche](https://raw.githubusercontent.com/youssoupha-marega/ymarega-copilot/main/docs/apercu.png)](https://ymarega-copilot-54d75654c763.herokuapp.com/)
 
 ## Mes outils
 
