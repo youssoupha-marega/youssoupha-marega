@@ -26,6 +26,14 @@ Je pars de la décision à prendre, pas de la technologie.
 
 [![Carte du jeu Battez l'algorithme](https://raw.githubusercontent.com/youssoupha-marega/battez-l-algorithme/main/docs/images/jeu.png)](https://battez-l-algorithme-8effd31bd166.herokuapp.com/)
 
+### 🏙️ Délais du 311
+
+**Un nid-de-poule signalé au 311 de Montréal : combien de temps avant que la demande soit fermée ?** On choisit un type de demande et un arrondissement. Le site montre 100 demandes semblables, et prévient là où le calcul se trompe davantage. Testé sur plus de 400 000 demandes.
+
+**[Voir le site](https://delais-311-8f193274fb7d.herokuapp.com/)** · [Documentation](https://delais-311-8f193274fb7d.herokuapp.com/guide/) · [Voir le code](https://github.com/youssoupha-marega/delais-311)
+
+[![100 points, un par demande semblable au 311](https://raw.githubusercontent.com/youssoupha-marega/delais-311/main/docs/images/delais.png)](https://delais-311-8f193274fb7d.herokuapp.com/)
+
 ### ⚡ EnergyStock AI
 
 **Peut-on prévoir l'action NextEra Energy sur cinq jours ?** Non, pas de façon fiable. J'ai testé des modèles sur 5 485 jours de bourse : aucun ne fait clairement mieux que « le cours ne bouge pas ». La démo montre comment vérifier une idée avant d'y croire.
