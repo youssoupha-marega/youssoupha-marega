@@ -26,6 +26,14 @@ Je pars de la décision à prendre, pas de la technologie.
 
 [![Carte du jeu Battez l'algorithme](https://raw.githubusercontent.com/youssoupha-marega/battez-l-algorithme/main/docs/images/jeu.png)](https://battez-l-algorithme-8effd31bd166.herokuapp.com/)
 
+### 🚨 Avant la perte
+
+**L'alarme sonne : gardez-vous le modèle, ou prenez-vous le remplaçant ?** Un modèle prévoit combien de prêts ne seront pas remboursés. Le système le surveille mois par mois, sur 1,7 million de vrais prêts, puis attend la décision d'une personne. L'alarme n'a pas battu une règle simple, et je le dis.
+
+**[Jouer](https://avant-la-perte-9937f3917e66.herokuapp.com/)** · [Documentation](https://avant-la-perte-9937f3917e66.herokuapp.com/guide/) · [Voir le code](https://github.com/youssoupha-marega/credit-risk-ai)
+
+[![L'alarme sonne en octobre 2005](https://raw.githubusercontent.com/youssoupha-marega/credit-risk-ai/main/docs/images/jeu.png)](https://avant-la-perte-9937f3917e66.herokuapp.com/)
+
 ### 🏙️ Délais du 311
 
 **Un nid-de-poule signalé au 311 de Montréal : combien de temps avant que la demande soit fermée ?** On choisit un type de demande et un arrondissement. Le site montre 100 demandes semblables, et prévient là où le calcul se trompe davantage. Testé sur plus de 400 000 demandes.
